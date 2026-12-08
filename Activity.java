@@ -19,7 +19,7 @@ class Volkswagen extends car {
     String brand;
     String model;
     
-    void displayBrandModel(String model, String brand) {
+    void displayBrandModel(String brand, String model) {
         this.model = model;
         this.brand = brand;
         System.out.println("Car brand: " + brand);
